@@ -1,0 +1,5 @@
+{
+  "RequiredVersion": 33,
+  "ModTable": "BG3CompanionExporter",
+  "FeatureFlags": ["Lua"]
+}

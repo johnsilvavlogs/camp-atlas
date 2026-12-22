@@ -1,0 +1,555 @@
+.repertoire {
+  --book-base: #1b1713;
+  --book-rule: #554434;
+  --book-muted: #d0bc9f;
+  --book-ink: #f7ebd8;
+  --book-accent: #e4c28d;
+  --book-action: #c5dbaa;
+  --book-bonus: #f1cf88;
+  --book-reaction: #b0d7e8;
+  --book-variant-width: 3.6rem;
+  --book-title: var(--bg3-font-keyboard-regular, var(--serif));
+  container: spellbook / inline-size;
+  min-width: 0;
+  margin: 0;
+  padding: 4px 2px;
+  color: var(--book-ink);
+}
+
+.repertoire-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 15px;
+}
+
+.repertoire-header h2 {
+  margin: 0;
+  font: 1.4rem/1.15 var(--book-title);
+  color: #f0d6a9;
+  overflow-wrap: anywhere;
+}
+
+.repertoire ::selection {
+  background: #72522f;
+  color: var(--book-ink);
+}
+
+.repertoire-source,
+.repertoire-intro,
+.repertoire-count,
+.repertoire-section-note,
+.repertoire-empty {
+  color: var(--book-muted);
+  font-size: .88rem;
+}
+
+.repertoire-source {
+  font-size: .76rem;
+}
+
+.repertoire-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0 clamp(8px, 2vw, 20px);
+  margin-top: 6px;
+  border-bottom: 1px solid var(--book-rule);
+}
+
+.repertoire-tab {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 10px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--book-muted);
+  text-align: center;
+  font-weight: 600;
+  font-size: .9rem;
+  line-height: 1.25;
+}
+
+.repertoire-tab[aria-pressed="true"] {
+  color: var(--book-ink);
+  border-bottom-color: var(--book-accent);
+}
+
+.repertoire-group-count {
+  color: var(--book-accent);
+  font-size: .8em;
+  font-variant-numeric: tabular-nums;
+}
+
+.repertoire-intro {
+  margin: 10px 0 0;
+  max-width: 76ch;
+  line-height: 1.45;
+}
+
+.repertoire-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(9.25rem, auto);
+  align-items: stretch;
+  gap: 8px;
+  margin-block: 12px 10px;
+}
+
+.repertoire-tools:has(.repertoire-cost[hidden]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.repertoire-search,
+.repertoire-cost,
+.repertoire-clear {
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #7b634a;
+  border-radius: 3px;
+  color: var(--book-ink);
+  font: inherit;
+  font-size: .89rem;
+}
+
+.repertoire-search,
+.repertoire-cost {
+  padding: 5px 10px;
+  background: var(--book-base);
+}
+
+.repertoire-search {
+  caret-color: var(--book-accent);
+}
+
+.repertoire-search::placeholder {
+  color: var(--book-muted);
+  opacity: .9;
+}
+
+.repertoire-clear {
+  padding: 4px 8px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--book-accent);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.repertoire-tab:hover,
+.repertoire-clear:hover {
+  background: #4a3624;
+  color: var(--book-ink);
+}
+
+.repertoire-filter-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: -7px 0 2px;
+}
+
+.repertoire-count {
+  font-variant-numeric: tabular-nums;
+}
+
+.repertoire-results {
+  max-block-size: min(58vh, 35rem);
+  max-block-size: min(58dvh, 35rem);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scroll-padding-block: 5px;
+}
+
+.repertoire-groups {
+  display: grid;
+  gap: 4px;
+}
+
+.repertoire-group {
+  min-width: 0;
+}
+
+.repertoire-group-heading {
+  display: grid;
+  grid-template-columns: 9px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--book-rule);
+  list-style: none;
+  cursor: pointer;
+  background: linear-gradient(100deg, #31251a, #241c16);
+}
+
+.repertoire-group-heading::-webkit-details-marker {
+  display: none;
+}
+
+.repertoire-group-heading::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid var(--book-accent);
+  border-top: 1px solid var(--book-accent);
+  transform: rotate(45deg);
+}
+
+.repertoire-group[open] > .repertoire-group-heading::before {
+  transform: rotate(135deg);
+}
+
+.repertoire-group-heading:hover {
+  background: #423120;
+}
+
+.repertoire-group-title {
+  font: 1.16rem/1.2 var(--book-title);
+  overflow-wrap: anywhere;
+}
+
+.repertoire-group-description {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.repertoire-group-caption {
+  color: var(--book-muted);
+  font-size: .78rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.repertoire-section-note {
+  margin: 8px 9px 0;
+}
+
+.repertoire-grid,
+.repertoire-variants {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.repertoire-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  column-gap: clamp(10px, 2vw, 24px);
+  padding: 0 2px 5px;
+}
+
+.repertoire-entry {
+  min-width: 0;
+  border-bottom: 1px solid var(--book-rule);
+}
+
+.repertoire-entry-heading {
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.repertoire-group:has(.repertoire-variant-toggle) .repertoire-entry-heading:not(:has(.repertoire-variant-toggle)) {
+  padding-inline-end: var(--book-variant-width);
+}
+
+.repertoire-entry-button {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 8px;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 54px;
+  padding: 5px 6px;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  text-align: left;
+}
+
+.repertoire-entry-button:has(.repertoire-entry-cost) {
+  grid-template-columns: 42px minmax(0, 1fr) 5.2rem;
+}
+
+.repertoire-entry-button:hover,
+.repertoire-entry-button[aria-expanded="true"] {
+  background: #382a1e;
+}
+
+.repertoire-entry-art {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  padding: 1px;
+  background: var(--bg3-inventory-slot, none) left top / 200% 200% no-repeat, #201910;
+  border: 1px solid #69543c;
+  border-radius: 2px;
+}
+
+.repertoire-entry-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.repertoire-entry-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  line-height: 1.2;
+}
+
+.repertoire-entry-name {
+  font: 1.08rem/1.17 var(--book-title);
+  overflow-wrap: anywhere;
+}
+
+.repertoire-entry-meta {
+  color: var(--book-muted);
+  font-size: .81rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.repertoire-entry-cost {
+  justify-self: end;
+  color: var(--book-muted);
+  text-align: end;
+  font-size: .8rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.repertoire-entry-cost[data-turn="action"] { color: var(--book-action); }
+.repertoire-entry-cost[data-turn="bonus"] { color: var(--book-bonus); }
+.repertoire-entry-cost[data-turn="reaction"] { color: var(--book-reaction); }
+
+.repertoire-variant-toggle {
+  display: grid;
+  flex: 0 0 auto;
+  align-content: center;
+  justify-items: center;
+  gap: 2px;
+  min-height: 44px;
+  flex-basis: var(--book-variant-width);
+  min-width: 44px;
+  padding: 4px 3px 3px;
+  border: 0;
+  border-left: 1px solid var(--book-rule);
+  color: var(--book-accent);
+  background: transparent;
+  font-size: .74rem;
+  line-height: 1.15;
+  white-space: normal;
+}
+
+.repertoire-variant-toggle:hover,
+.repertoire-variant-toggle[aria-expanded="true"] {
+  background: #45321e;
+}
+
+.repertoire-variant-toggle::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+  transform: rotate(45deg);
+}
+
+.repertoire-variant-toggle[aria-expanded="true"]::after {
+  transform: rotate(225deg);
+}
+
+.repertoire-variants {
+  padding: 0 4px 2px 12px;
+  border-top: 1px solid var(--book-rule);
+  background: #2c2118;
+}
+
+.repertoire-variants li + li {
+  border-top: 1px solid var(--book-rule);
+}
+
+.repertoire-variants .repertoire-entry-art {
+  width: 31px;
+  height: 31px;
+}
+
+.repertoire-empty {
+  padding: 9px 0;
+}
+
+.repertoire-coverage {
+  margin-top: 8px;
+  color: var(--book-muted);
+  font-size: .82rem;
+}
+
+.repertoire-coverage summary {
+  width: fit-content;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.repertoire-coverage li + li {
+  margin-top: 4px;
+}
+
+.repertoire-coverage ul {
+  margin: 1px 0 0;
+  padding-inline-start: 18px;
+}
+
+.repertoire :is(button, input, select, summary, .repertoire-results):focus-visible {
+  outline: 2px solid var(--book-accent);
+  outline-offset: -2px;
+}
+
+body:has(.repertoire-entry-button:is([aria-expanded="true"], [aria-describedby~="sheet-item-preview"]))
+  > .native-tooltip .preview-description {
+  font-size: .96rem;
+  line-height: 1.55;
+}
+
+@container spellbook (max-width: 650px) {
+  .repertoire-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container spellbook (max-width: 420px) {
+  .repertoire-tools {
+    grid-template-columns: minmax(0, 1fr) minmax(8rem, 44%);
+  }
+
+  .repertoire-search {
+    font-size: 1rem;
+  }
+}
+
+@container spellbook (max-width: 375px) {
+  .repertoire-group:has(.repertoire-variant-toggle) .repertoire-entry-heading:not(:has(.repertoire-variant-toggle)) {
+    padding-inline-end: 0;
+  }
+
+  .repertoire-entry-button:has(.repertoire-entry-cost) {
+    grid-template-columns: 42px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 2px 8px;
+  }
+
+  .repertoire-entry-button:has(.repertoire-entry-cost) .repertoire-entry-art {
+    grid-row: span 2;
+  }
+
+  .repertoire-entry-cost {
+    grid-column: 2;
+    justify-self: start;
+    text-align: start;
+  }
+}
+
+@media (max-width: 900px) and (orientation: portrait) {
+  [data-view="atlas"] #sheet-panel[data-page="spellbook"]:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    scrollbar-gutter: auto;
+  }
+
+  [data-view="atlas"] [data-page="spellbook"] :is(#sheet-body, .sheet-repertoire, .repertoire) {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-block-size: 0;
+  }
+
+  [data-view="atlas"] [data-page="spellbook"] .repertoire {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  [data-view="atlas"] [data-page="spellbook"] .repertoire-header h2 {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  [data-view="atlas"] [data-page="spellbook"] .repertoire-tabs {
+    margin-top: 0;
+  }
+
+  [data-view="atlas"] [data-page="spellbook"] .repertoire-results {
+    /* On short screens, allow the surrounding drawer to scroll before a
+       filter or a note can squeeze the result list out of existence. */
+    flex: 1 0 9.5rem;
+    min-block-size: 9.5rem;
+  }
+}
+
+@media (pointer: coarse) {
+  .repertoire-coverage summary {
+    min-height: 44px;
+    align-content: center;
+  }
+}
+
+.repertoire-tabs {gap:4px;margin-top:10px;border:0;}
+.repertoire-tab {
+  padding:5px 17px;min-height:38px;font:1.02rem/1.2 var(--serif);
+  border:1px solid #63503c;background:var(--well);border-radius:2px;
+}
+.repertoire-tab[aria-pressed="true"] {
+  border-color:var(--bronze);color:#ffe0ab;background:var(--band);
+  box-shadow:inset 0 0 0 2px #1a100a;
+}
+.repertoire-intro {font-size:1rem;padding:5px 0;}
+.repertoire .repertoire-tools {gap:7px;margin-block:12px;}
+.repertoire-tools :is(.repertoire-cost,.repertoire-search) {
+  border:1px solid #7a5b3c;border-radius:2px;background-color:#171211;color:var(--paper);
+  font:1rem var(--serif);
+}
+.repertoire-tools .repertoire-search {
+  background:var(--bg3-inventory-search-icon,none) no-repeat 10px center/20px;
+  background-color:#130f0f;padding-inline-start:38px;
+}
+.repertoire-search::placeholder {opacity:1;color:#bda991;}
+.repertoire-groups .repertoire-group {border:0;background:transparent;margin-bottom:7px;}
+.repertoire-group .repertoire-group-heading {
+  background:linear-gradient(90deg,#4a36279c 5%,#191410 94%);
+  border-block:1px solid #795839;min-height:40px;padding:8px 12px;
+}
+.repertoire-group-title {font:1.1rem/1.2 var(--serif);color:#f6d396;}
+.repertoire-group-caption {color:var(--book-muted);font-size:.95rem;}
+.repertoire-group .repertoire-entry-button {gap:10px;min-height:53px;padding-inline:8px;}
+.repertoire-entry .repertoire-entry-art {width:36px;height:36px;background-color:#160f0c;border-radius:2px;border:1px solid #85603e;}
+.repertoire-entry .repertoire-entry-name {font:1.04rem/1.17 var(--serif);}
+.repertoire-entry .repertoire-entry-meta {font-size:.9rem;}
+.repertoire-entry .repertoire-entry-cost {font:normal .86rem/1.2 var(--serif);}
+.repertoire .repertoire-coverage summary {font:1rem var(--serif);color:var(--muted);}
+@container spellbook (max-width:26rem) {
+  .repertoire-tab {flex:auto;padding-inline:6px;font-size:.94rem;}
+  .repertoire-entry .repertoire-entry-art {width:31px;height:31px;}
+  .repertoire-group .repertoire-entry-button {gap:7px;padding-inline:4px;}
+  .repertoire .repertoire-tools {margin-block:7px 10px;}
+}
+@media (pointer:coarse) {
+  .repertoire-tabs .repertoire-tab,.repertoire-group .repertoire-group-heading {min-height:44px;}
+}

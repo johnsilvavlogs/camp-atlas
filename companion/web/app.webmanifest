@@ -1,0 +1,11 @@
+{
+  "id": "/",
+  "name": "Camp Atlas",
+  "short_name": "Camp Atlas",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#110f10",
+  "theme_color": "#191513",
+  "icons": [{"src":"/camp-atlas.png","sizes":"256x256","type":"image/png","purpose":"any"}]
+}

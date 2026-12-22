@@ -1,0 +1,809 @@
+{
+  "installedBytes": 80675007,
+  "bundle": {
+    "bytes": 30661872,
+    "cabinetBytes": 29649943,
+    "cabinetOffset": 1001840,
+    "cabinetSha512": "ec19448ebf7f31a63b1c86f980e8f546bc8cf8c45ffaa219d6fb2122af07bd836e8dd784e10769b98829a43e512e59a166e8dbeb9eca194860f5ae0df9e6ef25",
+    "sha512": "c202a6721d66f49086e087a58e31c448062b0718fdd66b31807d7b2b31673adae5d3ccb36fc7451e113172ce59913d6c8034a35d5cc1cf6b079d5b544f1f425b",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x64.exe"
+  },
+  "packages": {
+    "a0": {
+      "cabinetBytes": 28588423,
+      "files": {
+        "fil.49ocam_06kv1wzjeczati3eqpe": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.FileSystem.DriveInfo.dll",
+          "b590790f7378243adeb02003911506491a9b76dc3d2b01acd5b7dc485a0c76bb"
+        ],
+        "fil.xwgld1h.d_umivwejywkgddpso": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Text.Encoding.dll",
+          "677fef60be9acb153be1ccaac221ecc93c358231d21cbfd69c98ae98fa71929b"
+        ],
+        "fil0hqqusuctfufhvcn36raizxfbnm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.TraceSource.dll",
+          "b2663087d8cf28ca42851a67213a44b6d608f5676e2e0dda0b1da14f371da723"
+        ],
+        "fil0yk.h7fiuxjuqia.9jcwcpcyd4c": [
+          "shared/Microsoft.NETCore.App/10.0.15/mscordbi.dll",
+          "d3c09b90b6599b15c37c6172cdc6f2e61d63c7c72922a49e4703a0668f8f9af9"
+        ],
+        "fil1eszqxkpclvvzhdslkitm5iw4xi": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.XPath.dll",
+          "eadca97de5fb0750e725c7e1f02ba20636fce6e0f8417e67d72f0a66e709a86f"
+        ],
+        "fil1vzkcymqjfsvslwkxlpj6lhpuja": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Primitives.dll",
+          "607bcbf14bebe5643257d26d67968e16cbe6b02180e7ff8d337b428aaa80d52b"
+        ],
+        "fil1z_tcg9izpvjeqckk6l1wnz9198": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Timer.dll",
+          "af0370e66f201115b9cc2bc774ee6e54858647381ed55bb72e44095478d03a44"
+        ],
+        "fil28j0oria1.br6r.mznvlhmxsrdw": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Loader.dll",
+          "20660ce31358fe64b0a44aa0bb08022e1081f7d8e1c24a27673e74123000908e"
+        ],
+        "fil3.7iuk4ljuborpdq1zibq7lt2le": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.WebProxy.dll",
+          "3e0fff6d5a0f0fcd6fac449ec6f81ab4bbb65bf4d1844097264de03c6a9e12b5"
+        ],
+        "fil349kunwrobvjsso0gj5mpn6bklg": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.FileVersionInfo.dll",
+          "16257d9fd42996b0e12e7a0a2da8dcebaf05cc75ca6cf33e591790a10a69598a"
+        ],
+        "fil3d8j5eytc9zbc5xaoacjsk4ifla": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.InteropServices.JavaScript.dll",
+          "ac07e7df59a35bf4ee5ef78502ce187a1880b83612a7bac427f78255c172d35c"
+        ],
+        "fil3gun14vg52qw5t4yvktp8pgl_vg": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ComponentModel.dll",
+          "e6a85ff45d7ea39b809610331d1350275515ff840bc2cec5a4d352f76a000f8f"
+        ],
+        "fil3msbtqbpjsvkgmb3hucfkiizscs": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ValueTuple.dll",
+          "e6ec3e8c2013a3387978258aa60e947b46ef1d0bdb97d26f860609e696e1365e"
+        ],
+        "fil3zh7rj5equ9dxudkiuerbmlhiqq": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ComponentModel.DataAnnotations.dll",
+          "0b47479c27b050e90cc0c232561781f71a85df75686758eff459890e73045d81"
+        ],
+        "fil47ho7np1deubdbblu225b24jjjm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.dll",
+          "bea35c3eaf37895b32ff2b90d4b077d61732a7bcc7c9178aa441719d72503be0"
+        ],
+        "fil4qr5kflx4emnum8fqhpsmzjboeq": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.AccessControl.dll",
+          "2081ed669eec7431786a8529506f60d2c2ed3b83523eea0d4fd627dac29e2f4a"
+        ],
+        "fil5cn_9d1ysmrz4yf452x8beajdhu": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.TypeExtensions.dll",
+          "380e0b37748c77a120f42ef91453099520bc45af1b0c65b0d3fa6b88f0fa4738"
+        ],
+        "fil5k7bt1ucczfnoe5cn_hvyjz6xc8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ServiceModel.Web.dll",
+          "9af5e984adf9989a462618c55de79429563ee20f583e40ad9d001f5022d0b4bd"
+        ],
+        "fil5mvwdd_f0cupnazrd2qrldcyitg": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Sockets.dll",
+          "6ee2e8c007d307d94dcdb9b1864c0894ca1621c51f43d2683981cac4f7823b7e"
+        ],
+        "fil5wrjdgg.o6chjkekj678tvrdpwk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.Serialization.dll",
+          "3db5344fc841410d44647dd5a1fef3b1d543501d59ded9ebbc96be2372913191"
+        ],
+        "fil5wuc6mqgxocu4iusa78jdz6ysd8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Principal.dll",
+          "089428925c94b2cd5a5faede9bf7799ffa144e899a1e56f1c2c05159660da580"
+        ],
+        "fil6abipkimlznpnzj3eo7zc_x10ru": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.CompilerServices.Unsafe.dll",
+          "0c2a4e77f62bc47e73ee4868364d7de3013cc41b42f71989f601c0cfb2ef8c8d"
+        ],
+        "fil6czaimo9ilxugidug4hugtixyo4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.DiagnosticSource.dll",
+          "8048c2af87406c3573d09c78696171ca6f3bb155fac3f7684e01406bba61e700"
+        ],
+        "fil6knr6jydo6oztx1bmohsu4_as3u": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Numerics.dll",
+          "da30ddc2fbfed6382c9a029f4ab19eca96a60ce36bda432f2feb5e209ccd2457"
+        ],
+        "fil6ukzvfoz7h8ovag52w9pg3dvxxu": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.TextWriterTraceListener.dll",
+          "a2cc28d05d8b7a2f0d224b6c9a77d9a546d69029aad266a1a6ef33c4dde33f4f"
+        ],
+        "fil6x1oaep17elkcivaa0etk.wbfve": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.Algorithms.dll",
+          "bfebcc7308e202b1971d621883574a203ecab74ae992a152dd4071ed08fa00d7"
+        ],
+        "fil73tje9sluwq3ul_jwayodvkl6ty": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Text.Encoding.Extensions.dll",
+          "3fc0097ce6e2d9f30f180ec390213593b778c04668bb882f860157ba7f6e956d"
+        ],
+        "fil7hc4ggwcq7oyyotkw0pfj7jfvz0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.Tracing.dll",
+          "a6dccae8d2c8ecddbc6c53d70f58daec02b45431edb4affd74d9626cfe073d07"
+        ],
+        "fil7pbu.qw79gf8it1oy_2_x8ykt38": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Private.CoreLib.dll",
+          "983f5c8957437aa38fcd239606e60dc2a4a6f551605311591a72e5b285eae957"
+        ],
+        "fil826p5fi9ppnuh05l9ky.ocz2zfo": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.Process.dll",
+          "126bd07fb3a59d1880d1d5ac11ade6e161932535eb5104550c4eba1d0abbfef0"
+        ],
+        "fil85azeibdoqgsbn7wepvrdd2tn9e": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.WebClient.dll",
+          "6d34f1715cbbb24445b88d3fa62bde425835471b72b04a6a20e2f96dc356a96f"
+        ],
+        "fil8t3wyxohlafsj6hzvto8cnt553w": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Channels.dll",
+          "91748936a96442fad345cceda65225708729950e3e19ab1259522f24f70bdc5a"
+        ],
+        "fil8ytpghwrxtiuistn8fmfgg9c.va": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Collections.Immutable.dll",
+          "9bf7f6c680bbb73d4412a3319368ddb8e7b58c6a6358802b738e3c2cdc5574d2"
+        ],
+        "fil9ditfs_zv_f.vzqnkzzqjrviir4": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.NETCore.App.deps.json",
+          "cba7a2f788bbb5ff726af60287189140a286949d79f6518d5f4e025267b5de2a"
+        ],
+        "fil9qxws.ad.jwronzyoidoyjemc7i": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Private.Xml.dll",
+          "e821f3686bc217ca44fe3a41c1b1c87ed4074651c8a95640b7b7bc567ab029fc"
+        ],
+        "fil9rtpjc06cfrgj1y3rkowyieowjo": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Private.Uri.dll",
+          "e13e63bee843aab6b4d21a4913001e9233397fa0c499b9131a63b75feacf3d5e"
+        ],
+        "fil9zmykac.a8mjgx_xmtrco1jt.l4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.Extensions.dll",
+          "1acbc49deb1a9410cfa6b357c1f2e185e8183584cf4ab237961ddd7a561a0efb"
+        ],
+        "fil_.3ibwyt9o.eef0v_z6etltkmcm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Formats.Tar.dll",
+          "0a49e083ed13e4dde812dc870e26f87e1e86a1b0592a661ed498ee49a274c2f3"
+        ],
+        "fil_b1rbu163vclstfojchn4zyzrp4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.Csp.dll",
+          "3737f8ea4d0a41d83e3e2d860e74b3ca2aab7349f9a265577b0f66faaa6ef109"
+        ],
+        "fil_dye5ybgpcf_uysrieswpe9gugs": [
+          "shared/Microsoft.NETCore.App/10.0.15/mscordaccore.dll",
+          "3eb536b8bd054c0b4a19332d25ffc90787f307b0367bae4dc222417d8107d247"
+        ],
+        "filaw3s.z21rvugdmvjzji9iiusjz8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Globalization.Extensions.dll",
+          "4a5ff15607bb3af1016a471eb2e3e93b94ab60da4b862de5de9aea27fb1ddf8a"
+        ],
+        "filbh0o92eq5jt7psrmqfl6fqwxx2s": [
+          "shared/Microsoft.NETCore.App/10.0.15/netstandard.dll",
+          "6b7a22cce7004dea2d1747db1f150e2809afa7d41508b1b288f967ec1332f2f5"
+        ],
+        "filbjcmwo9d0tq0fhcmvxvcigioez0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.dll",
+          "ebaa9bd6123c18b401b0a6606d5be5275a4bb3fe73ff623698c07df256dd5e3e"
+        ],
+        "filbpojk9to30uhqdjkepe5vkrgf3o": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.FileSystem.dll",
+          "b2b09f39e7cb61dddb3658d95a4feb62498d25a9a477a1e11f5faf36d829a19b"
+        ],
+        "filbq.rdkdbuflgwr6ka_e.mqexcsk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Compression.dll",
+          "8637cdee8cb539b4dc492b775805c6611b3a21226f13faa91babbb427e931fcf"
+        ],
+        "filbqnnmdvhpqtnwr1bbhnevdwhkz0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.Metadata.dll",
+          "4130c090aa1ed9a026ea6473be258b9e07dcb05097836ac569853272679a5c97"
+        ],
+        "filbr3hwflesyau2_hxzemcvdvknz0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Tasks.Parallel.dll",
+          "52aaf2bb3024068f062e92db12b6913b5c9ad3b92122b1ac0370fe0f40f06753"
+        ],
+        "filbyawgejqhpc_dspy9hntnqq__3w": [
+          "shared/Microsoft.NETCore.App/10.0.15/clrjit.dll",
+          "22231ec740134103c575c7869b060b4ba2250b4ab9b5f964b93e94298b53a1e1"
+        ],
+        "filbzxmnpip5_5kzbltq_wy9dowcda": [
+          "shared/Microsoft.NETCore.App/10.0.15/coreclr.dll",
+          "a6988fc77326c245873986446de4f15218df929664750d333cb2d42486c071da"
+        ],
+        "filc7xm4nkjtzy1clulvnruqwuwnxm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Intrinsics.dll",
+          "422f93053057449c08daa91b49f2eb7503fa4ccc1462ef5556cfe0e1fa5b0003"
+        ],
+        "filcfksdcrrxzxx7bz6tolehzhtkto": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Core.dll",
+          "7828fa13325f9b97ddd8d8e6dcb1cc54de1afc5fb2dc69a29f86ca686fb8e04c"
+        ],
+        "filcjwxdl2bnazs9lzatqrgfnbo6_a": [
+          "shared/Microsoft.NETCore.App/10.0.15/createdump.exe",
+          "5161f24ccbe3af9ff224cab8d667f87920a58136dd045b054999e19ac29004f3"
+        ],
+        "filcpj.z23qnmgt1t1hajwhsampug8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Extensions.dll",
+          "95b093657b594177ef20472048c926bb9ae39feae5783d6c630f56183937c433"
+        ],
+        "filcqqi.qhfxyv1ryy3huu9zeweakw": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Drawing.Primitives.dll",
+          "f86fecb7b6d545d57f4584f1c6dd499a747c760afc408b5d4f33a0a22813257f"
+        ],
+        "filctniye1twlgt_cgan9vyxsrvr2g": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Compression.Native.dll",
+          "68d68e5aad37470310f2b723afeda6447cf53746ad8e3ffabf44cda8cdcda6bd"
+        ],
+        "fild4kbsahbocfubd5goe9hoqrmioq": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Transactions.dll",
+          "32c9035d0d0425ac81823e0dcf390da9873af970d0c2856f584ac2470d806550"
+        ],
+        "fild5rodpcet9q_5vjrqnntvr7gvmk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Text.Encodings.Web.dll",
+          "34236c5ddbadbd3f96d0aaeb20e4525e88534fc28f1ca0b016d83848529f1167"
+        ],
+        "fild5xorj.mxvkzyydfdwc6wqkro7o": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.WebSockets.dll",
+          "e53874d48acec015893a570bbf02502905985fa66ca75b4f5f864eff219f5f87"
+        ],
+        "fildskywwbmi3x1o8wdvyrhfn0dplm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.dll",
+          "9966e1605fda50d083beaa307bcdb9daf0d8b7bae84771265d8c44534748ffd8"
+        ],
+        "fildvabklfpimm8xzefebp7kmrxuri": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Overlapped.dll",
+          "3042c32bb00bc3f4c182b29b39043b8bfe519dbc15ae31f1b7a57b8231958a58"
+        ],
+        "fildzvy4b61dsmzwvznhtwsuel9miy": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.Emit.ILGeneration.dll",
+          "04b1bf369e833d65c35ea84ecea7f69d125df2c5a224962b95ac43372790bd1a"
+        ],
+        "file5homadhde0yo7jcp.uqsykbv6i": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.ServicePoint.dll",
+          "678104fe7e696b9b182734ed4bbde61f23e8466c942a68baa9f9e504781aa978"
+        ],
+        "filec2xvkgp_rhqalfilbyoddf7.10": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Formats.Asn1.dll",
+          "dddde5e0942e6ed249f905d5d58bba797756477fe3424c94bd60abb73e95bc8f"
+        ],
+        "fileidyee3.q2ipw9o7ccwbxlyyhoa": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Serialization.Xml.dll",
+          "347900ebbba53a24797599363bf10070580fc970a9a6ce8d84dc95f416febfea"
+        ],
+        "filepf1zholnu.rnqxnn5nro5zvy00": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Linq.Expressions.dll",
+          "a4fcbd909bb6fdd8a058c06f23bd149a9dfb0b9462c2f757dbbc1da9dfd583e4"
+        ],
+        "filf1xtfe5mkivnkf1uwy0wx1oc7w4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Mail.dll",
+          "be2372646d6bf42afef16f9fe5c3514577ca8aa99b3d667fe7c808a5999cab9a"
+        ],
+        "filf3v9orc_b0cxr6wetsfqlhumche": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Text.Json.dll",
+          "24556d153c5c00af2f5722a36aaf76939849676bca64fce21ad9b30ecc1a7f64"
+        ],
+        "filf6dnxcz2tjytirmbviszv7tsdmq": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ComponentModel.Primitives.dll",
+          "088544116f6c6fc7c2d06ed33d580a0143fcea73c1f14aa9b83e54d441f6e2ec"
+        ],
+        "filfhkvrool95fwwce.afhplsemt.8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.Emit.Lightweight.dll",
+          "70d3e152e9c235b5d2945ebc8ad1df3c06a815677097a9df9cb192c33e4b1c38"
+        ],
+        "filflytqk50lwoxiocqzkarghkeuno": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.AppContext.dll",
+          "5824233c5a6129f5741e1e0bd14f60a58a38600bac384dc8b3cd09f969d67543"
+        ],
+        "filfv3bluwhut5phxw1dkbf243ipss": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.NETCore.App.runtimeconfig.json",
+          "31c8ce517cddc0deaceb26b5dff6ba5df55ac4e06e9afd0026e51faca23dc8a4"
+        ],
+        "filg.efpf815ephu1bbgvlhrseqpfu": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.WebHeaderCollection.dll",
+          "31e1ee3ad85465b84e818a903e0e87ab86b7b9c8943fea7136e13884f555cf8f"
+        ],
+        "filgooa3akqhl4mvuj5azm5fvzjum8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.InteropServices.dll",
+          "5ab8804e4fbd1a5a54afd9e674af544642b73916e25ee672e7b99adc3161adfc"
+        ],
+        "filgrf0lhsr18kesyluphrxex1h518": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Linq.Queryable.dll",
+          "600e77c705bf8550dbf0d1c3965020046424537362c3f76234feaeb12cc69844"
+        ],
+        "filgsn88jdx.habov_ruir2lkwqnh4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Security.dll",
+          "5ca4924950689ade61055daec5fd99d9f617acafabdd5b21c09e4329195909a7"
+        ],
+        "filgxqwom263d40blpv9rn.0fhjn_s": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Compression.ZipFile.dll",
+          "5534bfe9bccfb28357b85bb4b9f8692a25aeff40c03951813f55621f333bc5b4"
+        ],
+        "filhf3mp_gso04txr5hubvh8rezmmm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Principal.Windows.dll",
+          "6d8813fb7478e09d1411e48143d05306a11c88e2d7b48ced68b527c3e3bc97db"
+        ],
+        "filhszfgmlvdnlidvmnlt9znnwegty": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Transactions.Local.dll",
+          "2d43ff58649a8b680a95731321a172473381a54fb18bd78063702ecd1804df6f"
+        ],
+        "filhuncrm2lwxg7iot8b8pztx4ipl4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.StackTrace.dll",
+          "d1e815e1fa1aebdb63bab5c1878ddba84dd4c0e837545ff83d593620e054cca4"
+        ],
+        "fili0mggwobwm55f3tc2utumbh3nc8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Linq.AsyncEnumerable.dll",
+          "e4a6fcc5bfc7d9b9038e3a2d26e17aa9244b7b6a25b10c4ce3cf205689661040"
+        ],
+        "fili1sotzc3x598mrrvfxor8vz5flq": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Text.RegularExpressions.dll",
+          "19cc43f776292f988fe33abb15fe5cdd1f0540e97a2ec631161c9207e30da6ef"
+        ],
+        "filidqzumbiluxizciua9ffsaw7yh8": [
+          "shared/Microsoft.NETCore.App/10.0.15/WindowsBase.dll",
+          "79d27fe8e5f0b9eef211809d683141a7fbe1af2d920ca7e37456e9870856821e"
+        ],
+        "filiqrb05.twhdz4ze1encm_dskpke": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.dll",
+          "2699ce957e080e2fa5f87cfedfc0d469475fd8d1ada1f5db09c48a085c2282e3"
+        ],
+        "filiuy9cdd.pixou9cxncyiuiakmfo": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Globalization.Calendars.dll",
+          "d169ed333b4bab2d6f9ba6a0fc9e4f1a8301e97e9c265a46d949ea5651080c0d"
+        ],
+        "filize5pfpzxnkexl0psq6oqskgo7e": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Drawing.dll",
+          "76163a1b4918236bf2041036e76d83d75e0405a7a7022168121d21b3aa80e30d"
+        ],
+        "filjgxnugakr0bo.jvwv_s2t5enjng": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Http.dll",
+          "2db574037fe8cb2465043d080677d64c2b0ac0e4bb3944e6b6e84218c65d691c"
+        ],
+        "filjwv2c7mh_esytzi3exjj6opswyy": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.WebSockets.Client.dll",
+          "3929ecbf7fe9730aa09087ce1b0b95f7ad488700ed297a7b1db9bcdffd379eb7"
+        ],
+        "filk2fycwq9ptrepbcu5.501zmpnsy": [
+          "shared/Microsoft.NETCore.App/10.0.15/hostpolicy.dll",
+          "20405152b719ccb8d4e0361f3259db8875d8d4f3c97d1fbea4e1ca6cc6d21902"
+        ],
+        "filkbuyh9zspxthwtbmmt3h4yhqyn8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Collections.dll",
+          "07dedb131e9d8707a8025669f2b394ce512be868817fd47bc107dc9e8e4645d3"
+        ],
+        "filkcz0bldizpfgxn7pao7s1lhoxhw": [
+          "shared/Microsoft.NETCore.App/10.0.15/clrgc.dll",
+          "20a907670cdf3162d9b300914991d10ba28fc3c6b704377b58322c2886d9b8b3"
+        ],
+        "filkilsrapy2.er.mgjrl3.rhwyohg": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.ReaderWriter.dll",
+          "2c0d73ceb380f0bf0e2620dd3c270d926c903dc563a5e8879333eaae5f57bd49"
+        ],
+        "filkmxernmvdwtwpdlom7j4pre.qts": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Linq.dll",
+          "dc992ba1c1bac514d14cc923c154a6466be5a250c2b02c220f8f5d63074718e9"
+        ],
+        "filknbopegvln0zog7ss11gnutrwbk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Pipelines.dll",
+          "876f3ff1e05892226c1f0363468cdfda8f023b21400ee6177a56a1405914e1aa"
+        ],
+        "filkoz5vu3rzsovwp.ky0wkikb3ho8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.X509Certificates.dll",
+          "6fe5848bafd502672fd206e4208b64e1aca84627427e131e33167b0795309207"
+        ],
+        "fill1k7ulzejwy33n7dwcuxbnzacye": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Collections.Specialized.dll",
+          "1340913256353e85e0032196d5ba93507a190cd252686ffc19d5a5fc6afbb3d4"
+        ],
+        "fill83cvwnmcagx0vf0arecsjxxdja": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Compression.FileSystem.dll",
+          "889ecc7a7c5b44071aab2826fd6d6b8dad8b88ea04119870a3e4f2caaae95009"
+        ],
+        "filldzzue.nqcjcxr.iimzjgdix6.8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Configuration.dll",
+          "1f7c4f09bd5eebb988c7f6b16db293260a7ffdaf30e407ee44d1e492e83ae78f"
+        ],
+        "filllm2w6hlts1jlld6yh4og5clt6c": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ComponentModel.Annotations.dll",
+          "b3321a78a4d201096915ef125dd71579e88ae7e91dc8717245710f2dd2588476"
+        ],
+        "fillszhnagwonfmlzf664dyb5yya2i": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Ping.dll",
+          "ce93405cf2004efc69da60f2eba371bf6461631e8d37365209f74516dd917113"
+        ],
+        "fillw2ca.fpvclnqesokbmvj_qwlhe": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Pipes.dll",
+          "ad25ec1fd00def55631c6ec891b3bd270b80ce1754f90d4190f2caea28b8b842"
+        ],
+        "fillxadw42yazobyqob8zoalfpc.di": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Resources.ResourceManager.dll",
+          "41b34aa003a48c68fba186cd7b5ea4f68e8f6ce4418bd5a68a158a79ad58293c"
+        ],
+        "filly31lncowrh8bwoat7_olk_m2ma": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ObjectModel.dll",
+          "e10ee7ce6c29fb120f6609c74ab7d15732bc9eecca99e2341d955799f6a33216"
+        ],
+        "fillzrckd.djm5bwcgewlr4nle6jha": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Handles.dll",
+          "ddedbbb02981acde482bd310b3b48fe9a7003dec68d0cc4b9bcc3663f187a2a8"
+        ],
+        "filmcqfejvhxzoedqvbtrqkgvljqsc": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Serialization.Json.dll",
+          "025a34f5dbff2489bd101924aca35a01bfa1f9d842598e2e041b6edb8ff6845d"
+        ],
+        "filmddz90kwxnh5g9pnteckkniykui": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Globalization.dll",
+          "bdeb8d26d917976915190c6213907967b5a2ce83b7c575b67a71d121993dfd24"
+        ],
+        "filmegokwewy7jwgyta0statjnbsyw": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Data.DataSetExtensions.dll",
+          "f7dec6629d252f03e1c90e0a2ead24e482a2a24914101710391aba6dc8a453c7"
+        ],
+        "filmk04lfrffe5diarv.0zwvxgpw60": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Resources.Writer.dll",
+          "f4dd1d6fc7f69848f36ff753727331b10d49a5f58d089e18e5d0c10eaf5a0afa"
+        ],
+        "filmplp9rj9jgaglwozlzlhvjomidk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ComponentModel.EventBasedAsync.dll",
+          "0debe0eb6a38fb8f92ec7b58df01c742abb300ac71679e17a6bd42a9740499f2"
+        ],
+        "filmptcjwojwmljpe3jk4rhohiier8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Buffers.dll",
+          "b569db17c9a66433310a3b71a86157f025ae573f60d4bb4e20e5d1c3cac94896"
+        ],
+        "filmruuj.gsd26pnllcoigkeshafpw": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Tasks.Extensions.dll",
+          "c5273c4e16be5914a4975a7fe8c63d5db054931fe9bbb8fcef249e83ed246eb0"
+        ],
+        "filmw.3ip2uhhspff3zfhlghivo8ro": [
+          "shared/Microsoft.NETCore.App/10.0.15/clretwrc.dll",
+          "f25a11d20b069b3bab1279cfef14d46c058bc2dfe8d2fe8fe8d74fefe52448a0"
+        ],
+        "filn74gshsg648atcfqnbzpubutwxs": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.DispatchProxy.dll",
+          "aa7216f50f0729958763cb49931e74369c689c22618a0ebac4f92c7df5b1ed52"
+        ],
+        "filncppgwgubigyywvdoqqy5nhk0d4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Quic.dll",
+          "01f534df790ac9e11cf79e0e69c42cfc2dfab44c3da8c87d7d4af69188ff9307"
+        ],
+        "filnctljruyph1x7_mmugahim2ufiu": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Windows.dll",
+          "32dcb5c5f2dbd85b744ff708f39e3a703f5a75e96bb715569452601de11f1b4f"
+        ],
+        "filnd51l32uxporcyzb__owniknp10": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.Win32.Primitives.dll",
+          "01e04c9bae28f15661d0da411e959e305ef6d0d78a28eb938b3322e0473e0018"
+        ],
+        "filndzjxxlzwftm_aztji5x3izqpgs": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.SecureString.dll",
+          "f51d458bde0a367ebec626cc1c2247a374f5145170fd5df9fd501426f2cc2c4b"
+        ],
+        "filnffctrybwyevtqy8vzw9gvepqew": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Private.DataContractSerialization.dll",
+          "708714c803ec517c49f88a367e973e4c8a9b818d1a040f67d0a99ca1863e50fb"
+        ],
+        "filnroumkfovgcv4oc7juvb.iypy8s": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.dll",
+          "d610a5690ab8f3ab8329c06517694c51aec0e31cd4d7e375584ddcff7c844751"
+        ],
+        "filnskjmxqsg9lepmgu9ggpkbc1rig": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Web.dll",
+          "86c80fb864eecf77cd27c40bba62c5385e44bb689c4fc3c123769ecf4d77efc2"
+        ],
+        "filnsoivntoy_i2bw7gdke_4vzakjc": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.dll",
+          "22226debb0d6601d54f69ca122fd65af07bb869a6f8cb3141374bce0705e859d"
+        ],
+        "filoxwynu7lup_ua9duv2ywnzloao8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Web.HttpUtility.dll",
+          "a8228332990bae9ea580dc61cab15ac7a9d3ba02fc0ca66d88658fc9a60a1299"
+        ],
+        "filoypkebh2vdbbh.tmcsdbaf7t4ik": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Requests.dll",
+          "83586745515c0fd0e5d48248871fd9f7225657de5595c8b48e4d6a88bf4efeec"
+        ],
+        "filp2yen0xd9rvgxvio.rpoi_pp9o4": [
+          "shared/Microsoft.NETCore.App/10.0.15/.version",
+          "4c5a419de570385428ba2e16cc1d32ee8e7238f440389736a68c6c990d164999"
+        ],
+        "filpctvh5qyf6s6wqhlbqyrisuttwe": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Dynamic.Runtime.dll",
+          "02b2c3fd58f793718fd4a0707993b3cfac272541166ada7b0373902fe5fc6384"
+        ],
+        "filphiqcdompopc1r8edalliuzaias": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Numerics.Vectors.dll",
+          "1a2e6f7979950300c1bd28a8ea82d37bbf361d83fb2265b1577513b0d6df9633"
+        ],
+        "filpjnchhy_kbbuc1mcnq41fyssvho": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Serialization.dll",
+          "20c4a3e000268704d5a9fa72e10ddec5a462f2ed5ecd18e24d53c0b6929d15ed"
+        ],
+        "filq5xxf76gxhjezxvuskaudrisk8e": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.FileSystem.Primitives.dll",
+          "0602e2f6227d8a0842bba942fb84c9a68331266802c449af9e11aeb45f9193fe"
+        ],
+        "filqaio9tmfc0qwwl_hntjojtdaphc": [
+          "shared/Microsoft.NETCore.App/10.0.15/mscordaccore_amd64_amd64_10.0.1526.53008.dll",
+          "3eb536b8bd054c0b4a19332d25ffc90787f307b0367bae4dc222417d8107d247"
+        ],
+        "filqeicaddm0axqvazusrasy6o_ake": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Serialization.Formatters.dll",
+          "771bc4a61a546cd4a24332fa9161a94d2e55fa08600f8bf9250f6eb08a9afb77"
+        ],
+        "filqlqlkjmg9p5.f9a3vh1djl0mfdy": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.Emit.dll",
+          "98ecc074b2e42194daabc81ddafb55a7b3552ea18e8218442301beee0d5556e1"
+        ],
+        "filqobi5oxmpyp1m92tikn4_i6rdnc": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Numerics.dll",
+          "53b5bf64fd79c665adc58607116d33c4b2be3ae12e22360267e263e695886e57"
+        ],
+        "filraq3tsdrkzi3ahrchiq7rpeqjtc": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.DiaSymReader.Native.amd64.dll",
+          "ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b"
+        ],
+        "filrl2cpkp4gtutic.tfqizontzkpc": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.AccessControl.dll",
+          "cf3cd1099d2bf0d14d2663413efa99ef35ed934d3515be1c7264df58ff79c1e2"
+        ],
+        "filruhv4q8xh4xmlx_9oeeuqq8ifh0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ComponentModel.TypeConverter.dll",
+          "cb58d0133e1db4e85ff6502a55ac80160b7f06bef147b3970d01926075d0b588"
+        ],
+        "filrvfpdrcp_ssfwvdfh3xy3opiu3i": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.XmlDocument.dll",
+          "dd70d2a5487da1fd127582dce7f9981dcba248d50683052055643dc9e321126b"
+        ],
+        "fils.vyjcfvzznjetthm.hrucjofic": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.Encoding.dll",
+          "75b36584506dbd64b68e0d60a2189f70f03262d620cdf26b394b0abc97fe52fd"
+        ],
+        "filsbvytcsyklnydlietjisa8swyo0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.MemoryMappedFiles.dll",
+          "eb75d6a39e2babc14f70c12b1dbcdb57fb8763bd79d038c80b21182689b70f50"
+        ],
+        "filscaoauoyt8ulmd3wz4albfh18ng": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.IsolatedStorage.dll",
+          "aac0d8b2736ec46166bef6f2796b6f621af686552326f3e7e73921b7792989dd"
+        ],
+        "filsrauj7vprs_arl35qmd2.s6w.j8": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.Win32.Registry.dll",
+          "0d904208ba30d8808a4bbedd8e000bacf1a56417f6f725fc144f81a0c1d6097a"
+        ],
+        "filssi_yczwxzs4y0gt8arjn7wjqkk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.Tools.dll",
+          "a39e302a28f1f35cd9cd975c52358c7796330080920ddc4dcd3b336760b769fc"
+        ],
+        "filsw9dobjrdkz5pbhogkpuadphfww": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Data.Common.dll",
+          "92f99d39c9df497047c2a1a5ed126a5025e79d03908170be6dc6505453a27a1d"
+        ],
+        "filt2p41a70eeffbmrg6ngr0nj4yrw": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.FileSystem.Watcher.dll",
+          "0ffc38c087054451077a66e4c7f3c5b35869ef7911b5cc1598e7939ef3879a07"
+        ],
+        "filt_eorhofnocp37wi4et_tcpws8a": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.NetworkInformation.dll",
+          "499f0d2788382e9e628c3c82f57bf0dd8e86d7cc00b70765bca5153315eaa10f"
+        ],
+        "filtmhtt4p3leo.qo83zntauhz2uk8": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Resources.Reader.dll",
+          "c72a47e82365921b09a61f1ca72b722e4d28683d085035937dbfce32ba4503e2"
+        ],
+        "filtn6pfawgmnw4crq.etaeqlikk54": [
+          "shared/Microsoft.NETCore.App/10.0.15/clrgcexp.dll",
+          "b574745f1cebab1a7479b184a0299a5e284508f4095c7c0af72651de80461c53"
+        ],
+        "filtpt2h3znomn1pjswqum66h8votu": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Linq.Parallel.dll",
+          "adea4cf143f5da17a6d34bbd786deb47ec299dd6010f844dc9d53c386f4740d4"
+        ],
+        "filtrc3w_bib4gbhcol41wkgudfou0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.Http.Json.dll",
+          "354c0900786b9614bd89130888542b2098b1968ebb1a3bf838c82bbc0fb0211f"
+        ],
+        "filtx3avizux1yedjvdb8rxmou6ves": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.Cng.dll",
+          "a238bc58dabf109aa46685cd4aa3d18a8cc35f4b1e3788710465f2afe5813c9c"
+        ],
+        "filtzyhqj3toq29hdyxvtjj_otgg2o": [
+          "shared/Microsoft.NETCore.App/10.0.15/msquic.dll",
+          "d363de7b6b08b3c68f0bc87ae74843cb152067a9ea589a265631895f41a0ca45"
+        ],
+        "filugbgedmb0nk3avwbloyan5obhxk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Text.Encoding.CodePages.dll",
+          "372a3490aa5e4f6a56625a34615597590475e75588dbf27a20202ce5c12ae998"
+        ],
+        "filuhtgcmavffocm3psznttagjo.bc": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.Primitives.dll",
+          "8b2327ca2dffb76764610d6dcde98416df67f18891aea728e1259cfc001e73a9"
+        ],
+        "filuir95.1ymlbhj21w5tltzcwyliw": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.XDocument.dll",
+          "30651001959f0b6dfccd4432cbcfd0d07da0c5948d8914a109f108a9517d3b8b"
+        ],
+        "filuspnmhwvksxdlibypp9pfkszsou": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Collections.Concurrent.dll",
+          "00dcf6500d5a0796ec5878e5cff60f15bba20bae3c6d574e0a194e4c2089839c"
+        ],
+        "filuznohexo1bdusok8pdejakyugpk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Claims.dll",
+          "bc239918decbbd1e90f16c30f0182507342a5b0a82dc2d095e9b365ae0a391ab"
+        ],
+        "filv1dzrygfxclxbblbutbcq_thbxa": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.Linq.dll",
+          "dac823176f31b117dbac2ad9576f59607425eca50c73d02331ac3bc4852bb32e"
+        ],
+        "filvfmpyiyfs16osj4o4gy1o0gnr_i": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.dll",
+          "28f10f4ffad07b173af6114e74c5f57e8e02accb59850ef22abc4c6351ef349e"
+        ],
+        "filvp4ggifnfjdw4cck9fkrub4ykn0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Pipes.AccessControl.dll",
+          "e34322b26ea5aca715c6f92c3177556a02083e82d561ea90f37a12caaebe90d3"
+        ],
+        "filvr0z8la6nqerqlcozlvs642jajk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.Primitives.dll",
+          "2d4f209f4b2f7bc0af1e7fb39c99349f6ad081689e89028a8dce1d580e1f39d9"
+        ],
+        "filvt70gos8zaf37vie3hkmrwpu2n0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.UnmanagedMemoryStream.dll",
+          "e3b1ba5a4ff28ee788f1e88dfbb50762135a7c29f0adb93dbac9ac5284dec769"
+        ],
+        "filvv9qrevim71yqiexnphi.ax4bhi": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Tasks.dll",
+          "f0bb5a82e4f78a07499688319ba0bf5078758dddd5c6007028d65a18baeff45e"
+        ],
+        "filw6tvz.qg0yvyuafwenjs7vutkvy": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.Debug.dll",
+          "54340793a5d2f86aedc1573f0c438bb53ff810c13ad839362fe153a560acb9bc"
+        ],
+        "filwweslnzsmefcafxrg3m9kzem7f4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.ServerSentEvents.dll",
+          "324b0f8d305c967adccce3f126bf470e8aaa0a62d84695f71feb700f741d0abf"
+        ],
+        "filx2ltlsufscxgy6vc05uhvuzhx3i": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.NameResolution.dll",
+          "7bbeba9120a3ece73bd39fa2539750695f37815c8c6411c190cd20d3493bfdca"
+        ],
+        "filx4acpmjnygnfky4ps0bxl0l9io0": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.CSharp.dll",
+          "b48d497a3ec9ef5cf7fd1eeaf01e6f77673d8852c9c04a25b3b513b09e1f1c0b"
+        ],
+        "filxc8f2sxnv9dkcbwflbxxpvoivac": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Thread.dll",
+          "cd8833667e8f837040194ee9cca2e3e047c50a897e1514f59049c9d95e354a42"
+        ],
+        "filxdkg.fxie7yfqoglmu1czlm2kty": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.VisualBasic.dll",
+          "1af2d7c70e0c1e8829587d681e064b1df337b9fae69bfc954172490fb830367c"
+        ],
+        "filxhc5_sdmk4qcpyf5rpk6bac8lpk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.ThreadPool.dll",
+          "5d6b7a66161bca76c646c3ef954386bddef60070317d7381bd1f3cae3b6ed4cb"
+        ],
+        "filxib4.ldgegpgd.lmfosuodxaw9e": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.XPath.XDocument.dll",
+          "2dffedf3b83ab6c74f09eb71e0af6abc577d9df70545a09297546d2ad9c75eff"
+        ],
+        "filxkp80cpjqy1cuiqfxczmb03froc": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.CompilerServices.VisualC.dll",
+          "3ed2279decba500727a9cb1d810c08148bda497975efdc5db21d636b4b78f9ef"
+        ],
+        "filxnkz_gfsan.dtd_jh3ujsxzuvs4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Data.dll",
+          "5f1d2575f0a94826b2cc722be1548929a2756a5d9f8009c3e2235da400fddd9f"
+        ],
+        "filxubpd4fhpl4b4_ftqpoelpqgvdi": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.Cryptography.OpenSsl.dll",
+          "dc856022ebdec7f030817c7a6a5fcda06aefaa7e2c7b4cd83d8525db476d9823"
+        ],
+        "filykqu.z7x2b0fprfphmpgdumqd1a": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Net.HttpListener.dll",
+          "3ff234307783f345d9b11946bf1b8cdcac1f761e58526563d96392acb2612ff7"
+        ],
+        "filyngehwosu8blucmsqldiugz4ufm": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Memory.dll",
+          "ad367e1b7b733aa840cd6595ead967acb9fd9969cf644e06689bf2e841b515a0"
+        ],
+        "filyqhwjbnctqpuewv6xzw_0r3z3_0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.Serialization.Primitives.dll",
+          "acf3de0f2562fc05d70627944453443b1a9396a1d0a6ed598beeac35ca266057"
+        ],
+        "filyumxvwmdnnzidksrmtw08pouvze": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Private.Xml.Linq.dll",
+          "18c4e66a11ddc87ad9783439fe8097658acbc363e637b64ce65ec3574e84b057"
+        ],
+        "filyuqgd1bgaf_ser.gsm7wcuzmbzg": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Runtime.InteropServices.RuntimeInformation.dll",
+          "499c566f61b78a68d0f48ebb3a6d431c4f3875a1067943d903eab1e7d43fedc0"
+        ],
+        "filyv7kf9z.essuno4tkxirpociipg": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Console.dll",
+          "e406f27a12fabb43798d5b32238ab1c34ee10739102c150eee50bc646a51e042"
+        ],
+        "filywgn8gzntexh_fc_cvu9ndl6ub4": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.ServiceProcess.dll",
+          "e40fc253a50bee22e6e20e1af1140bdeb5e92f4459f0427bc8a05a0e81e74821"
+        ],
+        "filywhgmg4kpdvqltv0kpc58aymkuy": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Threading.Tasks.Dataflow.dll",
+          "e17e81e9395f0620f8f19653a4e10cabdc968bfc2b4f8f0bfbfa729a1042537a"
+        ],
+        "filywvigqcmdqszbvxbvobbitxqiei": [
+          "shared/Microsoft.NETCore.App/10.0.15/mscorlib.dll",
+          "3b72dd3231822316d3f4d649a7c6db115c7829e40978d564b543c4d34f5c5c16"
+        ],
+        "filz6jqitjkiwqjhpuzq9thfsomevi": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Security.dll",
+          "4887e93d7fbf6c6f0909579400ef892d42896a2123cc1a0c702f7c555e9e9d98"
+        ],
+        "filz_bg9nmhnyf8ng_h_hd.iboeank": [
+          "shared/Microsoft.NETCore.App/10.0.15/mscorrc.dll",
+          "41ee8d8da7be90058ac9cf3be848871a9b78f60fe6caf82777ea9776ac85f75c"
+        ],
+        "filzcsi9pu1ejzttt6x4htuhuxwxog": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.Compression.Brotli.dll",
+          "4453592a0674b86b0cd41bf3e021b22b3e118b7598926d5df4676da1a8ce24e6"
+        ],
+        "filzjmow9ylx.axyw7m2rjf2gtllaq": [
+          "shared/Microsoft.NETCore.App/10.0.15/Microsoft.VisualBasic.Core.dll",
+          "c22b26a9b48eea35ea5411e97208d82b0d5b247701e2be676bf61a1db0952672"
+        ],
+        "filzopvqsfuvpyhfnx8sgxb9rflf30": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Reflection.dll",
+          "9aa8acb636611ba2324bedd4dd9650bc9e7a1f016cf7acc4c2a69051c0cbed4b"
+        ],
+        "filzq28e8zmzo0fgatjj26x9m1hffe": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Diagnostics.Contracts.dll",
+          "7d564319c9c214c9b0c023fa3152242a1cb57b1ba1859a4b04dadc78c332d51e"
+        ],
+        "filzrqgo86ilfp0h5_tke1tbxojth0": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.IO.FileSystem.AccessControl.dll",
+          "c692a48ab5d7ef5389af22fbeafaf44a7a495eac4d0e9d18f5cedd8a691818b8"
+        ],
+        "filzxhrdo4iri7iilnxjgplbbu4ksk": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Collections.NonGeneric.dll",
+          "61bb3ddb69a1649ab3a77d5c9680532e41cf0596d347fdb9e43cb4729b2a6cdd"
+        ],
+        "filzytjytjq4e9nozy8vakxlfqpsiu": [
+          "shared/Microsoft.NETCore.App/10.0.15/System.Xml.XmlSerializer.dll",
+          "d7a56b018cd7419e83b60aecbc5ab01a1bbcc2b17f6c29e31e1cec8d3b1c08f8"
+        ]
+      },
+      "sha512": "c1d4797ba86f387b822153a4201b14b844270b7752ba397be13d4223d0cc80fd95448f9a57e0ffaa1943a7f6d1a03ba493272a65ff88e7bb9914eafe913a5a60"
+    },
+    "a1": {
+      "cabinetBytes": 143695,
+      "files": {
+        "filgs_q7jvzxx_71dupukgdhg7tzpw": [
+          "host/fxr/10.0.15/hostfxr.dll",
+          "2c14e9b4a540d98971b60cbaffcdde4f22328bd24bf75b68aa9e6bee13c2ca25"
+        ]
+      },
+      "sha512": "c8a9c1007b6daad516cf21708ee78709d5c43ddafa7c0959aba4bded0d86d77dcefbddd1c93c10739339de6ebd0ae3d90913db7d6e56798e0d8e8f4a01ae610e"
+    },
+    "a2": {
+      "cabinetBytes": 68066,
+      "files": {
+        "filecorehostexe": [
+          "dotnet.exe",
+          "0a1b7ca731245de1f267a9c3c4d1ef8705e0821923fcdd6e0d61c31132f51240"
+        ],
+        "filelicensetxt": [
+          "LICENSE.txt",
+          "7f6839a61ce892b79c6549e2dc5a81fdbd240a0b260f8881216b45b7fda8b45d"
+        ],
+        "filethirdpartynoticestxt": [
+          "ThirdPartyNotices.txt",
+          "deb4427a295e1ed474b0d81c5a0d972c1b550b9a715cda939cdfa9236b1b418f"
+        ]
+      },
+      "sha512": "38c985a1eb49580ddba3cd843edd15de94589a3f3c1c2db1271efcce103edc8275f3a6afd9468f1562367d2723d3cb51523ce35e2fb6932b913b3803ed18f166"
+    }
+  },
+  "provenance": {
+    "method": "Bundle and cabinet pins come from Microsoft release metadata and the Microsoft-signed bundle manifest. All MSI cabinet member IDs are mapped to byte-identical official runtime ZIP files, including the license and notices.",
+    "publisherMetadata": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json",
+    "runtimeZipSha512": "06f0bedd59ae4ac722ada805a6d6bbf605bcdc790c71f59b7003878072902b5cde5dec8c40c0baa81192660d4748e9d79afdbdcb0c0ea9d6b821d0a044c4c6dd"
+  },
+  "version": "10.0.15"
+}

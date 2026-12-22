@@ -1,0 +1,20 @@
+{
+  "CommandLineArgumentsParser.dll": "0b750d90de940d012eb91cf05db1c4490489a633169aa62d44891a13e34c997d",
+  "Divine.dll": "13c631770e5fcee21915e4ccfa18f3a77e9223b767c9dab201a7f9dfbb48a004",
+  "Divine.dll.config": "40690a208d27b72dae016627d7506448d59125d0fb46a99446fb7144fe8e88d7",
+  "Divine.exe": "65c47a5050e55f686b55484a901a01d0f1a1d5ba0e776f65fec71d3e1b2a16b7",
+  "Divine.runtimeconfig.json": "28329cf08f6505e73806b17558b187c02f0c1c516fe47ebfb7a013d082aaa306",
+  "K4os.Compression.LZ4.dll": "e282aadc2353b864fe95cd5fb525a1a093d99a30a5bf2530b7ab831d56179816",
+  "K4os.Compression.LZ4.Streams.dll": "b146cf3c769000cd5e4458cfed5da3c0e838b7b2da6dbe6dad458cd5a0e3ce41",
+  "K4os.Hash.xxHash.dll": "19d73fa58c1f6c12c61f30eaad91881bd06f50caf4b462b061bc1b45d0a577cd",
+  "LSLib.dll": "5dfe246b93cbc95531e011dbf18478c665a9de4f922f8b4a2b73da5a865c76d0",
+  "LSLibNative.dll": "4f70edad1bf5d080f845e3bd467659485d82780fcfbbf534ba86d4eb1dd5dffa",
+  "Newtonsoft.Json.dll": "22c649f75fce5be7c7ccda8880473b634ef69ecf33f5d1ab8ad892caf47d5a07",
+  "OpenTK.Mathematics.dll": "e4e51ee0fda264ff6a598583a686290f5917be2fa7ce5d13a9efc44c67465d24",
+  "SharpGLTF.Core.dll": "5bb3fe117f1787be46240a6a461bfd26cc97507c673a31b4b9d3ea888a1a46c0",
+  "SharpGLTF.Runtime.dll": "12a4be1feed2155b1402f5ffb11af3e019e010e863229b5e58a973094ea21ff2",
+  "SharpGLTF.Toolkit.dll": "9b5d7448dd4582cff3ef4abe31d0098de0c66071d4fff9a9a5fbfda853c9159e",
+  "System.IO.Hashing.dll": "5793782f0429f1de9f77bbf603eada472fee0956ad1de5a8d70d13fb93b1412e",
+  "System.IO.Pipelines.dll": "ebe139e495de76299dc357356c3b558382bb5ee5a355655389f1fc4297f35d26",
+  "ZstdSharp.dll": "18d897648edd4838ce91cf8eff9225c2927440a810b7fc4d0b3938792f7312b4"
+}
