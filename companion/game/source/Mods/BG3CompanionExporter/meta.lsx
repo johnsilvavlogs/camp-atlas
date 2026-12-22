@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="7" revision="1" build="1" />
+  <region id="Config">
+    <node id="root">
+      <children>
+        <node id="Dependencies">
+          <children>
+            <node id="ModuleShortDesc">
+              <attribute id="Folder" type="LSString" value="GustavX" />
+              <attribute id="MD5" type="LSString" value="ef3fcba3f3684b3088ad1f9874d4957c" />
+              <attribute id="Name" type="LSString" value="GustavX" />
+              <attribute id="PublishHandle" type="uint64" value="0" />
+              <attribute id="UUID" type="FixedString" value="cb555efe-2d9e-131f-8195-a89329d218ea" />
+              <attribute id="Version64" type="int64" value="145241946983300916" />
+            </node>
+          </children>
+        </node>
+        <node id="ModuleInfo">
+          <attribute id="Author" type="LSString" value="Codex" />
+          <attribute id="CharacterCreationLevelName" type="FixedString" value="" />
+          <attribute id="Description" type="LSString" value="Exports active party positions and character sheets for the local BG3 companion." />
+          <attribute id="FileSize" type="uint64" value="0" />
+          <attribute id="Folder" type="LSString" value="BG3CompanionExporter" />
+          <attribute id="LobbyLevelName" type="FixedString" value="" />
+          <attribute id="MD5" type="LSString" value="" />
+          <attribute id="MenuLevelName" type="FixedString" value="" />
+          <attribute id="Name" type="LSString" value="BG3 Companion Exporter" />
+          <attribute id="NumPlayers" type="uint8" value="4" />
+          <attribute id="PhotoBooth" type="FixedString" value="" />
+          <attribute id="PublishHandle" type="uint64" value="0" />
+          <attribute id="StartupLevelName" type="FixedString" value="" />
+          <attribute id="UUID" type="FixedString" value="8740760b-3d14-41cb-ac9d-e39827312168" />
+          <attribute id="Version64" type="int64" value="36028797018963968" />
+          <children>
+            <node id="PublishVersion">
+              <attribute id="Version64" type="int64" value="36028797018963968" />
+            </node>
+            <node id="Scripts" />
+          </children>
+        </node>
+      </children>
+    </node>
+  </region>
+</save>

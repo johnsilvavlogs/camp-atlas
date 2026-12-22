@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Camp Atlas">
+  <link rel="icon" href="/camp-atlas.png">
+  <link rel="apple-touch-icon" href="/camp-atlas.png">
+  <link rel="manifest" href="/app.webmanifest">
+  <meta name="theme-color" content="#191513">
+  <title>Camp Atlas · Baldur’s Gate 3</title>
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/assets/ui.css">
+  <link rel="stylesheet" href="/native-ui.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#map" aria-label="Camp Atlas, area map">
+      <span class="windrose" aria-hidden="true"></span>
+      <span class="brand-name">Camp Atlas</span>
+    </a>
+    <span class="game-name" id="game-name">Baldur’s Gate 3</span>
+    <label id="campaign-control" class="campaign-control" hidden>
+      <span>Campaign</span><select id="campaign-select" aria-label="Campaign"></select>
+    </label>
+    <nav aria-label="Companion views">
+      <a href="#map" id="nav-map" class="view-link" aria-current="page">Area map</a>
+      <a href="#sheet" id="nav-sheet" class="view-link">Character sheet</a>
+      <a href="#atlas" id="nav-atlas" class="view-link">Full-screen map</a>
+    </nav>
+    <a id="open-screens" class="screen-switch" href="/screens" aria-label="Screens" aria-haspopup="dialog" hidden>
+      <span class="screens-glyph" aria-hidden="true"></span><span class="screens-label">Screens</span>
+    </a>
+    <a id="open-settings" href="/screens#settings" hidden class="settings-switch" aria-label="Settings" aria-haspopup="dialog" title="Settings"><svg class="cog" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round">
+          <path d="M11.9 2h4.2l.8 3.1 2.2 1 2.8-1.7 2.8 3-1.6 2.8.8 2.1 3 .7v3.7l-3 .7-1 2.1 1.4 2.6-2.9 2.8-2.7-1.6-2.3.8-.6 2.4h-3.6l-.8-2.5-2-.7-2.9 1.6-2.8-2.8L5 19.5l-1-2-2.8-.8v-3.8l3-.7 1-2.1-1.6-2.8 2.9-2.9 2.6 1.7 2.2-1Z"/>
+          <circle cx="14" cy="14.5" r="5.4"/><path fill="currentColor" stroke="none" d="m14 11 2.7 3.5L14 18l-2.7-3.5Z"/>
+        </svg></a>
+    <details class="feed-readout" id="feed-readout">
+      <summary title="Connection status and update time"><span class="feed-status" role="status" id="feed-status">Connecting</span></summary>
+      <div class="source-time">
+        <span id="time-label">Waiting for a game update</span>
+        <time id="update-time"></time>
+        <button id="leave-screen" type="button" hidden>Disconnect this screen</button>
+      </div>
+    </details>
+  </header>
+
+  <main>
+    <header class="atlas-hud atlas-only" aria-label="Atlas location and view controls">
+      <div class="atlas-readout">
+        <div class="atlas-cartouche">
+          <h1 id="atlas-area">Area map</h1>
+          <div class="atlas-context">
+            <p id="atlas-area-detail"></p>
+            <span class="atlas-current-character" id="atlas-character"></span>
+            <span class="atlas-feed" id="atlas-feed" role="status" data-mode="waiting">Connecting</span>
+          </div>
+        </div>
+      </div>
+      <div class="atlas-window-tools">
+        <a id="atlas-screens" class="atlas-window-button screen-switch" href="/screens" aria-label="Screens"
+           aria-haspopup="dialog" title="Open another map window or connect a phone or tablet" hidden>
+          <span class="screens-glyph" aria-hidden="true"></span><span class="screens-label">Screens</span>
+        </a>
+        <a id="atlas-settings" href="/screens#settings" hidden class="atlas-window-button settings-switch" aria-label="Settings" aria-haspopup="dialog" title="Settings"><svg class="cog" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round">
+          <path d="M11.9 2h4.2l.8 3.1 2.2 1 2.8-1.7 2.8 3-1.6 2.8.8 2.1 3 .7v3.7l-3 .7-1 2.1 1.4 2.6-2.9 2.8-2.7-1.6-2.3.8-.6 2.4h-3.6l-.8-2.5-2-.7-2.9 1.6-2.8-2.8L5 19.5l-1-2-2.8-.8v-3.8l3-.7 1-2.1-1.6-2.8 2.9-2.9 2.6 1.7 2.2-1Z"/>
+          <circle cx="14" cy="14.5" r="5.4"/><path fill="currentColor" stroke="none" d="m14 11 2.7 3.5L14 18l-2.7-3.5Z"/>
+        </svg></a>
+        <button type="button" id="atlas-fullscreen" class="atlas-window-button" aria-label="Enter browser fullscreen" aria-pressed="false" title="Browser fullscreen" hidden>
+          <span class="atlas-window-glyph atlas-fullscreen-glyph" aria-hidden="true"></span><span class="atlas-window-label">Fullscreen</span>
+        </button>
+        <a href="#map" id="atlas-back" class="atlas-window-button" aria-label="Back to standard map" title="Back to standard map">
+          <span class="atlas-window-glyph atlas-back-glyph" aria-hidden="true"></span><span class="atlas-window-label">Back</span>
+        </a>
+      </div>
+      <div id="atlas-party-rail" role="group" aria-label="Active party portraits" hidden></div>
+    </header>
+    <section id="empty" hidden>
+      <div class="empty-frame">
+        <span class="windrose" aria-hidden="true"></span>
+        <h1 id="empty-heading">Waiting for your party</h1>
+        <p id="empty-detail">Open Baldur’s Gate 3 and load a campaign. Your map will appear here automatically.</p>
+        <a id="empty-screens" class="screen-switch" href="/screens" aria-haspopup="dialog" hidden>
+          <span class="screens-glyph" aria-hidden="true"></span>Set up another screen
+        </a>
+      </div>
+    </section>
+
+    <div id="display" hidden>
+      <div class="view-heading">
+        <div class="heading-identity">
+          <span id="hero-frame" class="hero-frame" hidden></span>
+          <div>
+            <h1 id="view-title"></h1>
+            <p id="view-subtitle"></p>
+          </div>
+        </div>
+        <div id="vitals-host" hidden></div>
+        <button type="button" id="compact-party-toggle" aria-expanded="false" aria-controls="party-panel">
+          <span class="atlas-action-icon" data-icon="party" aria-hidden="true"></span>Party
+        </button>
+        <button type="button" id="build-toggle" aria-expanded="false" aria-controls="build-host" hidden>Abilities</button>
+        <div id="build-host" hidden></div>
+      </div>
+
+      <div class="workspace">
+        <aside id="party-panel" class="roster-panel bg3-scrollport" aria-labelledby="roster-heading">
+          <header><h2 id="roster-heading">Party</h2><span id="party-count"></span></header>
+          <div class="roster-groups" id="roster-groups" role="group" aria-label="Character roster" hidden>
+            <button type="button" id="show-party" aria-pressed="true">Active party</button>
+            <button type="button" id="show-camp" aria-pressed="false">In camp</button>
+          </div>
+          <button id="party-player" type="button" aria-haspopup="dialog" aria-controls="player-dialog" hidden>Choose your player</button>
+          <div id="roster" class="roster" aria-label="Select a party member"></div>
+          <div class="party-foot" id="party-foot"></div>
+        </aside>
+        <section id="map-panel" class="map-panel" aria-label="Party location">
+          <div id="map-marker-controls" class="map-marker-controls bg3-scrollport" role="region" aria-labelledby="map-legend-heading">
+            <h2 id="map-legend-heading" class="map-legend-heading">Map legend</h2>
+            <div class="map-marker-toolbar">
+              <div class="map-marker-legend" role="group" aria-label="Map marker visibility">
+                <button type="button" id="map-marker-quests" aria-pressed="true" disabled>
+                  <span aria-hidden="true" class="map-pin-glyph" data-kind="quest"></span>Quests
+                </button>
+                <button type="button" id="map-marker-locations" aria-pressed="true" disabled>
+                  <span aria-hidden="true" class="map-pin-glyph" data-kind="location"></span>Locations
+                </button>
+                <button type="button" id="map-marker-waypoints" aria-pressed="true" disabled>
+                  <span aria-hidden="true" class="map-pin-glyph" data-kind="waypoint"></span>Waypoints
+                </button>
+              </div>
+              <button type="button" id="map-marker-find" class="map-marker-find" title="Find markers" aria-controls="map-marker-finder" aria-expanded="false">
+                <span class="map-marker-search-glyph" aria-hidden="true"></span><span class="find-label">Find markers</span>
+              </button>
+            </div>
+            <div id="atlas-legend-layers" class="atlas-only" role="group" aria-label="Map layers and exploration"></div>
+            <aside id="map-marker-detail" class="map-marker-detail" aria-labelledby="map-marker-name" hidden>
+              <span id="map-marker-kind" class="map-pin-glyph map-marker-detail-glyph" aria-hidden="true"></span>
+              <div class="map-marker-copy">
+                <h3 id="map-marker-name" tabindex="-1"></h3>
+                <p id="map-marker-position" class="map-marker-position"></p>
+                <p id="waypoint-hint" hidden>Choose this waypoint on the in-game map to fast travel.</p>
+                <details id="map-marker-journal" class="map-marker-journal" hidden>
+                  <summary id="map-marker-journal-heading">Journal entries</summary>
+                  <div id="map-marker-journal-list" class="map-marker-journal-list bg3-scrollport" role="region" tabindex="0" aria-label="Journal entries"></div>
+                </details>
+              </div>
+              <div class="map-marker-actions">
+                <button type="button" id="map-marker-center">Show on map</button>
+                <button type="button" id="map-marker-clear">Clear</button>
+              </div>
+            </aside>
+            <section id="map-marker-finder" class="map-marker-finder" aria-labelledby="map-marker-heading" hidden>
+              <div class="map-marker-finder-head">
+                <h3 id="map-marker-heading" tabindex="-1">Find markers</h3>
+                <button id="map-marker-all" type="button" hidden>All markers</button>
+                <button id="map-marker-close" type="button" aria-label="Close marker finder">×</button>
+              </div>
+              <input id="map-marker-search" class="map-marker-search" type="search" aria-label="Search markers" placeholder="Search markers">
+              <p class="map-marker-status" id="map-marker-status" role="status"></p>
+              <ul id="map-marker-results" class="map-marker-results bg3-scrollport" aria-label="Matching map markers"></ul>
+            </section>
+          </div>
+          <div class="map-stage" id="map-stage">
+            <canvas id="map" tabindex="0" aria-label="Party location map. Drag to pan, pinch to zoom, or use the arrow and zoom keys."></canvas>
+            <div class="map-meta"><span class="ink-dot"></span><span id="map-type">Position grid</span></div>
+            <div class="map-tools">
+              <button type="button" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+              <button type="button" id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+              <button type="button" id="recenter" class="recenter" aria-label="Recenter on selected character" title="Recenter on selected character"><span aria-hidden="true">◎</span></button>
+            </div>
+            <div class="layer-control" id="layer-control" hidden>
+              <label for="map-layer">Layer</label><select id="map-layer"></select>
+            </div>
+            <div class="map-note" id="map-note" hidden></div>
+          </div>
+          <footer class="map-footer">
+            <div class="position"><span class="marker-key" aria-hidden="true"></span><span id="map-focus"></span><span class="coordinates" id="coordinates"></span></div>
+            <div class="follow-controls">
+              <button type="button" id="follow-player">Follow player</button>
+              <button type="button" id="choose-player" aria-label="Choose your player" aria-haspopup="dialog" aria-controls="player-dialog" title="Choose your player" hidden><span aria-hidden="true"></span></button>
+            </div>
+          </footer>
+          <div id="saved-map-controls" class="saved-map-controls" role="group" aria-label="Saved map layers" hidden>
+            <span id="saved-map-date"></span>
+            <label><input type="checkbox" id="saved-map-fog" checked>Fog of war</label>
+          </div>
+        </section>
+
+        <section id="sheet-panel" class="sheet-panel bg3-scrollport" aria-label="Selected character details" hidden>
+          <nav id="sheet-navigation" class="sheet-navigation" aria-label="Character sheet sections" hidden>
+            <a id="section-equipment" href="#sheet">Inventory</a>
+            <a id="section-spellbook" href="#sheet?section=spellbook">Spellbook</a>
+            <a id="section-conditions" href="#sheet?section=conditions">Conditions</a>
+          </nav>
+          <div id="sheet-body"></div>
+          <p class="missing" id="no-conditions" hidden></p>
+        </section>
+
+      </div>
+      <button type="button" class="atlas-panel-close atlas-only" id="atlas-panel-close" aria-keyshortcuts="Escape" aria-label="Close panel" title="Close panel (Esc)" hidden>
+        <span aria-hidden="true">×</span><kbd aria-hidden="true">Esc</kbd>
+      </button>
+    </div>
+    <div class="atlas-action-bar atlas-only">
+      <div class="atlas-actions" role="group" aria-label="Atlas panels">
+        <button type="button" id="atlas-party" aria-label="Party" aria-controls="party-panel" aria-pressed="false" aria-keyshortcuts="P">
+          <span class="atlas-action-icon" data-icon="party" aria-hidden="true"></span><span>Party</span><kbd aria-hidden="true">P</kbd>
+        </button>
+        <button type="button" id="atlas-markers" aria-label="Map legend" aria-controls="map-marker-controls" aria-pressed="false" aria-keyshortcuts="J" title="Markers, map layers and exploration">
+          <span class="atlas-action-icon" data-icon="markers" aria-hidden="true"></span><span>Legend</span><kbd aria-hidden="true">J</kbd>
+        </button>
+        <button type="button" id="atlas-inventory" aria-label="Inventory" aria-controls="sheet-panel" aria-pressed="false" aria-keyshortcuts="I">
+          <span class="atlas-action-icon" data-icon="inventory" aria-hidden="true"></span><span>Inventory</span><kbd aria-hidden="true">I</kbd>
+        </button>
+        <button type="button" id="atlas-spellbook" aria-label="Spellbook" aria-controls="sheet-panel" aria-pressed="false" aria-keyshortcuts="K">
+          <span class="atlas-action-icon" data-icon="spellbook" aria-hidden="true"></span><span>Spellbook</span><kbd aria-hidden="true">K</kbd>
+        </button>
+      </div>
+    </div>
+  </main>
+  <dialog id="map-settings" aria-labelledby="map-settings-heading">
+    <button type="button" id="settings-dismiss" aria-label="Close map settings">×</button>
+    <h2 id="map-settings-heading">Map settings</h2>
+    <label class="map-setting"><input type="checkbox" id="settings-fog" checked>
+      <span>Fog of war<small>Use saved exploration and reveal ground near the live party on this screen.</small></span>
+    </label>
+    <button type="button" id="settings-player" hidden>Choose your player</button>
+  </dialog>
+  <dialog id="player-dialog" aria-labelledby="player-heading" aria-describedby="player-help">
+    <button id="player-dismiss" type="button" aria-label="Close player selection">×</button>
+    <h2 id="player-heading">Choose your player</h2>
+    <p id="player-help">This screen follows whoever you control, even when you switch to a companion.</p>
+    <div id="player-list"></div>
+    <button type="button" id="player-game-default" hidden>Clear this screen’s choice</button>
+  </dialog>
+</body>
+</html>

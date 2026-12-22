@@ -1,0 +1,77 @@
+Camp Atlas for Windows — closed beta
+
+Keep Baldur’s Gate 3 on your main screen and follow your party on a second screen. The game PC reads the save, prepares the original map and item artwork from your installed game, and serves the companion in a browser.
+
+Install and play
+
+1. On a Windows 10 or 11 x64 PC with Baldur’s Gate 3 installed, save your mod order if you use a manager. Close BG3 and the manager. Allow several GB of free space for setup and connect to the internet.
+2. Open Camp Atlas Setup and choose Install Camp Atlas. It finds your game, checks the Public profile and prepares the required tools. If BG3 has never been opened, leave setup running, reach the game’s main menu once and quit normally. Setup continues automatically. Choose your game folder if discovery finds multiple installations or none.
+3. Start BG3 and load your campaign. The map switches to Live when your party appears. Next time use Open Map in the Camp Atlas Start menu folder. You can pin that shortcut to the taskbar. It restores a minimized window. Edge or Chrome supports a dedicated window. Another default browser can open the map in a normal tab.
+
+Setup adds the Camp Atlas exporter to the active mods and installs Norbyte’s Script Extender updater when needed. It prepares private copies of Python, Pillow, .NET and LSLib using Windows PowerShell. You do not need BG3 Mod Manager, PowerShell 7 or any command-line steps. Co-op players should use matching mod orders.
+
+Windows may ask for permission to write to a protected game folder. On a PC missing the native Microsoft Visual C++ x64 runtime, finish the Microsoft installer when it opens. The beta is unsigned and Windows or a managed device policy may block it. Script Extender may download updates when you start BG3.
+
+While playing
+
+The portraits on the map show the active party and current HP. Select a portrait to follow that character. P opens the full party with followers and camp members. J opens the map legend with marker search, available floors and saved fog. I opens inventory and K opens the spellbook. Use Home to recenter and Escape to close a panel. Touch the same controls on a phone or tablet.
+
+Playing together
+
+On each screen, choose your player. Switching characters on that controller updates its own map. Select any portrait to inspect it. Press Follow to return to your controller, or use the arrow beside Follow to choose a different player. Each summon shows its distance from its owner when they share a floor.
+
+Open Legend to find discovered waypoints or search objectives. A quest pin can hold several journal goals. Show on map previews the destination, including supported floors above or below you. Use the in-game map to travel. Fog of war starts on. You can turn it off in Settings. The map combines saved exploration with the ground near your live party. Quest objectives reflect the latest supported save imported during setup.
+
+After an upgrade, the desktop shortcut opens the installed version for your selected campaign. If another map or application occupies the usual local port, Camp Atlas finds an available port and remembers it for the next click. Share Screen keeps its separate Wi-Fi address.
+
+Automatic Power Saving is on by default. After all Camp Atlas views have been closed or hidden for about 30 seconds, the game checks positions and health once a second and pauses inventory and spell scans. Any visible Camp Atlas view brings back the full feed automatically. To keep full collection running between views, turn off Automatic Power Saving in Settings on the game PC. Camp Atlas remembers your choice. If you kept this off in Beta 15, switch it off once after upgrading. If another tool reads the export files directly, turn this setting off to keep its full data current.
+
+The spellbook fills in automatically for every party member. When the map is live but a section is still catching up, Last observed shows when its information was collected.
+
+Adding screens
+
+Open Screens on the map or Share Screen from the Camp Atlas Start menu folder.
+
+• Monitor attached to this PC — choose Open another window, move it to that display and choose Fullscreen. No Wi-Fi or camera needed.
+• Phone, tablet or another computer — choose Start sharing on the PC. Open the address it shows and press Connect, or scan the QR. One address works for all your devices. No account, code or PC approval is required by default.
+
+Anyone on that network can view your shared campaign. Use a trusted network. Normal sharing uses unencrypted local HTTP. In Settings, turn off Let devices join without approval if you want to approve new visitors. Stop sharing ends network access without closing your local map.
+
+Bookmark the map after connecting. The PC can resume a registered campaign on the same verified network. If the device address changes or browser data is cleared, open the current address and choose Connect again. Prepared maps and live updates travel directly from the PC during play.
+
+Change campaign or prepare more maps
+
+You can run these advanced commands from the installed application folder or the extracted ZIP. An explicit -Port requests that exact port. Repeating setup reuses valid preparation work.
+
+• To choose a particular checkpoint, including Honour Mode, run
+  ".\Setup Camp Atlas.cmd" -Save "D:\My saves\HonourMode.lsv"
+• To choose a game installation or a drive with more room, run
+  ".\Setup Camp Atlas.cmd" -GameData "D:\Games\Baldurs Gate 3\Data" -DataDirectory "D:\Camp Atlas data"
+• To prepare every supported base-game region before traveling, run
+  ".\Setup Camp Atlas.cmd" -AllMaps
+• To follow the live party in an unregistered or origin-only game, run
+  ".\Open Map.cmd" -CurrentGame
+• To open the prepared checkpoint for an origin-only character, run
+  ".\Open Map.cmd" -SavedCampaign
+
+These examples use Command Prompt. In PowerShell, put the call operator & before the quoted launcher name. Run Check Setup.cmd for a read-only diagnostic. Advanced users can supply -PythonPath, -LSLibPath and an optional offline -Wheelhouse to Setup Camp Atlas.cmd. Use -Offline when all required tools are already local.
+
+Beta coverage
+
+Native maps cover the Nautiloid, Wilderness (including the Underdark and Grymforge), Shadow-Cursed Lands (including Last Light Inn), Rivington and Wyrm’s Crossing, and the Lower City and its sewers. When you enter a supported base-game region, Camp Atlas can prepare its artwork in the background while continuing to show positions. Run setup after changing your mod order, or use -AllMaps to prepare maps in advance. On the Rivington exterior, fog and quest markers come from the matching saved checkpoint. Party positions come from the running game. English item effects and icons depend on the definitions available in the installed game and verified mods.
+
+Your private data
+
+Setup can use an exact, verified copy of the Microsoft runtime already on the PC to prepare its own private runtime. On compatible NTFS drives, Install Camp Atlas compresses verified private tool files during setup or upgrade. The map itself uses the original game artwork.
+
+The installer contains the companion and its exporter. Setup stores your personal maps, save imports, and tool paths on the PC. The default data folder is %LOCALAPPDATA%\CampAtlas. Share the original installer link with testers. The optional local benchmark in companion\beta\PERFORMANCE.md produces aggregate timings.
+
+Before changing existing game integration files, Setup keeps backups under the private data folder. To stop using the exporter, close the companion and disable BG3 Companion Exporter in your normal mod order. Script Extender may also serve your other mods.
+
+Official downloads
+
+Python for Windows — https://www.python.org/downloads/windows/
+Microsoft .NET 10 x64 Runtime — https://dotnet.microsoft.com/en-us/download/dotnet/10.0
+Norbyte BG3 Script Extender — https://github.com/Norbyte/bg3se/releases
+BG3 Mod Manager — https://github.com/LaughingLeader/BG3ModManager/releases
+Norbyte LSLib 1.20.4 — https://github.com/Norbyte/lslib/releases/tag/v1.20.4
