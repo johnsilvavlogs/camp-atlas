@@ -10,8 +10,11 @@ The [VirusTotal report for the original file](https://www.virustotal.com/gui/fil
 | --- | --- | --- |
 | December 22, 2026 | 2 of 69 | SecureAge and Symantec |
 | December 24, 2026 at 13:31 UTC | 4 of 70 | CrowdStrike Falcon, Palo Alto Networks, SecureAge and Symantec |
+| December 26, 2026 at 06:19 UTC | 3 of 68 | CrowdStrike Falcon, Palo Alto Networks and SecureAge |
 
-These results concern the same file. They remain unresolved. The [source and build instructions](BUILDING.md#reviewing-the-windows-setup-program) cover the application package, desktop launcher and setup program. You can inspect the original upload without running it.
+These scans cover the same file. On December 26, the report listed Symantec as **Undetected**. Three engines still flagged the installer in that scan. Nexus makes its own decision about download availability.
+
+The [source and build instructions](BUILDING.md#reviewing-the-windows-setup-program) cover the application package, desktop launcher and setup program. You can inspect the original upload without running it.
 
 The original upload was 675,328 bytes. Its SHA-256 is `496d9248cac39343a1a2a91e7dcec9032b095e48e9434ce76398f0efd799f7ff`. A matching hash establishes which file you have. It does not establish safety. Leave antivirus and Windows protections enabled.
 
