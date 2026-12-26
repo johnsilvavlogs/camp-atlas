@@ -36,7 +36,27 @@ python -B scripts/rebuild_payload.py --lslib "C:\path\to\Packed\Tools" --prepare
 
 The [rebuild script](scripts/rebuild_payload.py) checks all 18 required LSLib files, builds the native helper from C#, packs the nine exporter source files with Divine and invokes the original [application packager](companion/beta/build_bundle.py). It compares the regenerated DLL, PAK, ZIP and every packaged file with the release. It operates in a temporary directory. The optional `--prepare-tests` keeps the verified DLL and PAK at the two ignored paths used by the tests. It refuses to replace different files.
 
-**Scope of reproducibility.** The 534,218-byte application ZIP is reproducible with the reference tools. The [Windows installer build](companion/installer/build.py) wraps it with a launcher, an icon and the setup UI. The .NET Framework compiler stamps generated IDs and timestamps into those executables. A locally compiled EXE can have a different SHA-256. The installer build runs its own output in verification mode. The two commands above do not run Setup.
+### Reviewing the Windows setup program
+
+The ZIP contains the app. The Windows setup program also has its own code and a separate desktop launcher. A ZIP comparison alone does not check either one.
+
+For a static review, start with the [installer entry point](companion/installer/Setup.cs), [setup prompts](companion/installer/SetupWindow.cs), [desktop launcher](companion/installer/DesktopLauncher.cs) and [map startup](companion/installer/MapLaunch.cs). The [build script](companion/installer/build.py) shows the compiler arguments, both manifests and the three embedded resources. [Setup behavior and network access](SECURITY.md) lists the game changes and publisher downloads.
+
+**Optional full build for reviewers.** The final build step runs the newly compiled EXE with `/verify`. It checks the packaged files and launcher header and exits before installation. This still executes code. For a read-only inspection of a submitted file, use step 1 instead. Use an isolated Windows development environment for the full build and leave Windows protections enabled.
+
+Start from the [Beta 17 tag](https://github.com/johnsilvavlogs/camp-atlas/tree/v0.1.0-beta.17). Complete step 2 with `--prepare-tests` so the helper DLL and exporter PAK are available. Windows PowerShell and the x64 .NET Framework compiler are required in addition to the .NET SDK. From the checkout root, run the following in PowerShell.
+
+```powershell
+$compiler = Join-Path $env:SystemRoot 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+if (!(Test-Path -LiteralPath $compiler)) { throw 'Missing .NET Framework x64 compiler.' }
+$out = Join-Path $PWD 'build\CampAtlasSetup-0.1.0-beta.17.exe'
+if (Test-Path -LiteralPath $out) { throw 'Use a clean checkout with an empty build folder.' }
+python -B companion/installer/build.py --version 0.1.0-beta.17 --output $out
+if ($LASTEXITCODE) { throw 'Setup build or verification failed.' }
+Get-FileHash -LiteralPath $out -Algorithm SHA256
+```
+
+The reference application ZIP is 534,218 bytes. Compare it with the hash in step 1. The outer EXE also includes compiler timestamps and generated identifiers, so its whole-file digest can vary between builds. Use `--installer` only for the original upload. A local build is separate from the file Nexus is reviewing.
 
 ## 3. Run the tests
 

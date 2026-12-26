@@ -2,9 +2,18 @@
 
 ## Beta 17 file review
 
-On December 22, 2026, Nexus Mods quarantined the unsigned Windows installer for review. The [linked VirusTotal report](https://www.virustotal.com/gui/file/496d9248cac39343a1a2a91e7dcec9032b095e48e9434ce76398f0efd799f7ff) showed two detections out of 69 engines, from SecureAge and Symantec. The public warning did not specify which check caused the quarantine. See the [Nexus Files tab](https://www.nexusmods.com/baldursgate3/mods/28033?tab=files) for current availability.
+On December 22, 2026, Nexus Mods quarantined the unsigned Windows installer for review. The [Nexus Files tab](https://www.nexusmods.com/baldursgate3/mods/28033?tab=files) shows the current download status. Nexus has not identified which check triggered the quarantine.
 
-The original upload was 675,328 bytes. Its SHA-256 is `496d9248cac39343a1a2a91e7dcec9032b095e48e9434ce76398f0efd799f7ff`. [Check a local copy without running it](BUILDING.md). A matching hash establishes which file you have. It does not establish safety. Leave antivirus and Windows protections enabled.
+The [VirusTotal report for the original file](https://www.virustotal.com/gui/file/496d9248cac39343a1a2a91e7dcec9032b095e48e9434ce76398f0efd799f7ff) has changed since submission.
+
+| Scan observed | Detections | Engines reporting a detection |
+| --- | --- | --- |
+| December 22, 2026 | 2 of 69 | SecureAge and Symantec |
+| December 24, 2026 at 13:31 UTC | 4 of 70 | CrowdStrike Falcon, Palo Alto Networks, SecureAge and Symantec |
+
+These results concern the same file. They remain unresolved. The [source and build instructions](BUILDING.md#reviewing-the-windows-setup-program) cover the application package, desktop launcher and setup program. You can inspect the original upload without running it.
+
+The original upload was 675,328 bytes. Its SHA-256 is `496d9248cac39343a1a2a91e7dcec9032b095e48e9434ce76398f0efd799f7ff`. A matching hash establishes which file you have. It does not establish safety. Leave antivirus and Windows protections enabled.
 
 ## What setup does
 
