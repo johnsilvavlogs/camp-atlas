@@ -13,8 +13,9 @@ The [VirusTotal report for the original file](https://www.virustotal.com/gui/fil
 | December 26, 2026 at 06:19 UTC | 3 of 68 | CrowdStrike Falcon, Palo Alto Networks and SecureAge |
 | December 30, 2026 at 04:37 UTC | 2 of 67 | CrowdStrike Falcon and SecureAge |
 | December 31, 2026 at 05:14 UTC | 2 of 69 | CrowdStrike Falcon and SecureAge |
+| December 31, 2026 at 13:59 UTC | 1 of 62 | CrowdStrike Falcon |
 
-All scans cover the same installer. On December 31, VirusTotal listed Palo Alto Networks and Symantec as **Undetected**. CrowdStrike Falcon and SecureAge still flagged the file. Nexus Mods still had the download in quarantine when we checked that day. Its moderators decide when to release it.
+All scans cover the same installer. The number of engines varies by scan. In the 13:59 UTC report, SecureAge, Palo Alto Networks and Symantec each returned **Undetected**. CrowdStrike Falcon still flagged the file. Nexus Mods reviews the download separately.
 
 The [source and build instructions](BUILDING.md#reviewing-the-windows-setup-program) cover the application package, desktop launcher and setup program. You can inspect the original upload without running it.
 
